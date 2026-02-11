@@ -1,0 +1,239 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.3.0 Chrome/140.0.7339.249 Electron/38.7.2 Safari/537.36" version="29.3.0">
+  <diagram name="Page-1" id="HZd-J0BGTc7ct_vCf27n">
+    <mxGraphModel dx="2562" dy="1308" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="euDeJV63clTpsoT-6a86-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;" value="" vertex="1">
+          <mxGeometry height="1430" width="20" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="euDeJV63clTpsoT-6a86-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="front router&lt;div&gt;= httpclient&lt;/div&gt;" vertex="1">
+          <mxGeometry height="240" width="100" x="200" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="muvnYZfeuoRofapitOih-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;autosize=1;resizable=0;" value="App Frontend" vertex="1">
+          <mxGeometry height="30" width="100" x="10" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-1" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="front controller" vertex="1">
+          <mxGeometry height="1440" width="100" x="440" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-2" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="Handler mapping" vertex="1">
+          <mxGeometry height="280" width="100" x="680" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-3" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ControllerRV" vertex="1">
+          <mxGeometry height="1410" width="100" x="920" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-4" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="MapperRV" vertex="1">
+          <mxGeometry height="1160" width="100" x="1160" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-5" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="RepositoryRV" vertex="1">
+          <mxGeometry height="1070" width="100" x="1880" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-6" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ValidationMetier" vertex="1">
+          <mxGeometry height="1080" width="100" x="1640" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-7" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ServiceRV" vertex="1">
+          <mxGeometry height="1170" width="100" x="1400" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-8" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="ORM" vertex="1">
+          <mxGeometry height="1070" width="100" x="2120" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-9" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="BD" vertex="1">
+          <mxGeometry height="1080" width="100" x="2360" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-14" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="REQUETE POST&amp;nbsp;">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="59.32352941176464" y="120" as="sourcePoint" />
+            <mxPoint x="249.5" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-15" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="demande d&#39;envoie requete">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="249.32352941176464" y="160" as="sourcePoint" />
+            <mxPoint x="489.5" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-16" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="resoud le mappage">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="489.32352941176464" y="200" as="sourcePoint" />
+            <mxPoint x="729.5" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-17" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" target="CLKUUMW8UX_XJ5lUzNag-6" value="validation du requestdto">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="969.3235294117644" y="320" as="sourcePoint" />
+            <mxPoint x="1209.5" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="DTO --&amp;gt; entity">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="969.3235294117644" y="475" as="sourcePoint" />
+            <mxPoint x="1209.5" y="475" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-19" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="validation metier">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="1449.3235294117653" y="600" as="sourcePoint" />
+            <mxPoint x="1689.5" y="600" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-20" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="createRv(entity)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="969.3235294117644" y="560" as="sourcePoint" />
+            <mxPoint x="1449.5" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" target="CLKUUMW8UX_XJ5lUzNag-3" value="createRv(RvRequestDto)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="489.32352941176464" y="280" as="sourcePoint" />
+            <mxPoint x="729.5" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="message erreur">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="969.4999999999995" y="720.0000000000002" as="sourcePoint" />
+            <mxPoint x="489.32352941176464" y="720.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="erreur metier">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1449.5" y="680.0000000000002" as="sourcePoint" />
+            <mxPoint x="969.3235294117644" y="680.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-24" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="exception metier">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1689.5" y="640.0000000000002" as="sourcePoint" />
+            <mxPoint x="1449.3235294117653" y="640.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="Rv entity">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1209.5" y="514" as="sourcePoint" />
+            <mxPoint x="969.3235294117644" y="514" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-26" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="vue avec erreurs">
+          <mxGeometry relative="1" x="0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="489.5" y="426" as="sourcePoint" />
+            <mxPoint x="59.32352941176464" y="426" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="reponse erreur">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="969.4999999999995" y="395" as="sourcePoint" />
+            <mxPoint x="489.32352941176464" y="395" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-28" edge="1" parent="1" source="CLKUUMW8UX_XJ5lUzNag-6" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="erreurs">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1449.5" y="359" as="sourcePoint" />
+            <mxPoint x="969.3235294117644" y="359" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-29" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="ControllerRV.create()">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="729.5" y="236" as="sourcePoint" />
+            <mxPoint x="489.32352941176464" y="236" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="vue avec erreurs">
+          <mxGeometry relative="1" x="0.001" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="489.5" y="760.0000000000002" as="sourcePoint" />
+            <mxPoint x="59.32352941176464" y="760.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="INSERT INTO">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="2168.961538461538" y="880" as="sourcePoint" />
+            <mxPoint x="2409.5" y="880" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="persist">
+          <mxGeometry relative="1" width="80" x="-0.0022" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="1928.961538461538" y="840" as="sourcePoint" />
+            <mxPoint x="2169.5" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-33" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="save(entity)">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="1449.3235294117653" y="819.0000000000002" as="sourcePoint" />
+            <mxPoint x="1929.5" y="819.0000000000002" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-34" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="RV entity">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1929.5" y="1000" as="sourcePoint" />
+            <mxPoint x="1448.961538461538" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="RV Persisté">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2169.5" y="960" as="sourcePoint" />
+            <mxPoint x="1928.961538461538" y="960" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="ok">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="2409.5" y="920" as="sourcePoint" />
+            <mxPoint x="2168.961538461538" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-37" edge="1" parent="1" source="CLKUUMW8UX_XJ5lUzNag-3" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="entity --&amp;gt; DTO">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1449.5000000000005" y="1083" as="sourcePoint" />
+            <mxPoint x="1208.6818181818185" y="1083" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-39" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="model + view">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="969.5" y="1203" as="sourcePoint" />
+            <mxPoint x="488.68181818181847" y="1203" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-40" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" target="CLKUUMW8UX_XJ5lUzNag-3" value="ResponseDTO">
+          <mxGeometry relative="1" width="80" as="geometry">
+            <mxPoint x="1208.6818181818185" y="1123" as="sourcePoint" />
+            <mxPoint x="1449.5000000000005" y="1123" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-41" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="confirmation et rv en attente">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="489.5" y="1273" as="sourcePoint" />
+            <mxPoint x="58.68181818181802" y="1273" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-42" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=170;" value="alt" vertex="1">
+          <mxGeometry height="240" width="1680" x="40" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-43" parent="CLKUUMW8UX_XJ5lUzNag-42" style="text;html=1;" value="donnee invalides" vertex="1">
+          <mxGeometry height="20" relative="1" width="100" as="geometry">
+            <mxPoint x="190" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-44" parent="CLKUUMW8UX_XJ5lUzNag-42" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;" value="donnee valide" vertex="1">
+          <mxGeometry height="10" width="1680" y="107" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-45" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=170;" value="alt" vertex="1">
+          <mxGeometry height="240" width="1920" x="40" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-46" parent="CLKUUMW8UX_XJ5lUzNag-45" style="text;html=1;" value="donnee invalides" vertex="1">
+          <mxGeometry height="20" relative="1" width="100" as="geometry">
+            <mxPoint x="190" y="10" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="CLKUUMW8UX_XJ5lUzNag-47" parent="CLKUUMW8UX_XJ5lUzNag-45" style="line;strokeWidth=1;dashed=1;labelPosition=center;verticalLabelPosition=bottom;align=left;verticalAlign=top;spacingLeft=20;spacingTop=15;html=1;whiteSpace=wrap;" value="donnee valide" vertex="1">
+          <mxGeometry height="10" width="1920" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="rYE3BHb7EXmQfoVPLxo7-1" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;" value="RV entity">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1450.27" y="1030" as="sourcePoint" />
+            <mxPoint x="969.7315384615381" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
